@@ -1,0 +1,214 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Plátanos",
+      "category": "frescos",
+      "price": 1.99,
+      "image": "https://images.unsplash.com/photo-1574226516831-e1dff420e37f"
+    },
+    {
+      "id": 2,
+      "name": "Tomates",
+      "category": "frescos",
+      "price": 2.49,
+      "image": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337"
+    },
+    {
+      "id": 3,
+      "name": "Pechuga de Pollo",
+      "category": "frescos",
+      "price": 6.99,
+      "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791"
+    },
+    {
+      "id": 4,
+      "name": "Filete de Salmón",
+      "category": "frescos",
+      "price": 9.5,
+      "image": "https://images.unsplash.com/photo-1544943910-4c1dc44aab44"
+    },
+    {
+      "id": 5,
+      "name": "Lechuga",
+      "category": "frescos",
+      "price": 1.29,
+      "image": "https://images.unsplash.com/photo-1622205313162-be1d5712a43f"
+    },
+    {
+      "id": 6,
+      "name": "Arroz",
+      "category": "despensa",
+      "price": 2.99,
+      "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c"
+    },
+    {
+      "id": 7,
+      "name": "Pasta",
+      "category": "despensa",
+      "price": 1.49,
+      "image": "https://images.unsplash.com/photo-1556761223-4c4282c73f77"
+    },
+    {
+      "id": 8,
+      "name": "Aceite de Oliva",
+      "category": "despensa",
+      "price": 5.99,
+      "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5"
+    },
+    {
+      "id": 9,
+      "name": "Judías en Conserva",
+      "category": "despensa",
+      "price": 1.2,
+      "image": "https://images.unsplash.com/photo-1514996937319-344454492b37"
+    },
+    {
+      "id": 10,
+      "name": "Cereales de Desayuno",
+      "category": "despensa",
+      "price": 3.79,
+      "image": "https://images.unsplash.com/photo-1515003197210-e0cd71810b5f"
+    },
+    {
+      "id": 11,
+      "name": "Zumo de Naranja",
+      "category": "bebidas",
+      "price": 2.5,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd5bba3f"
+    },
+    {
+      "id": 12,
+      "name": "Agua Mineral",
+      "category": "bebidas",
+      "price": 0.99,
+      "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad"
+    },
+    {
+      "id": 13,
+      "name": "Refresco de Cola",
+      "category": "bebidas",
+      "price": 1.89,
+      "image": "https://images.unsplash.com/photo-1581006852262-e4307cf6283a"
+    },
+    {
+      "id": 14,
+      "name": "Café",
+      "category": "bebidas",
+      "price": 4.75,
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085"
+    },
+    {
+      "id": 15,
+      "name": "Té Verde",
+      "category": "bebidas",
+      "price": 2.99,
+      "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7"
+    },
+    {
+      "id": 16,
+      "name": "Leche",
+      "category": "lácteos",
+      "price": 1.45,
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150"
+    },
+    {
+      "id": 17,
+      "name": "Queso Cheddar",
+      "category": "lácteos",
+      "price": 3.99,
+      "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d"
+    },
+    {
+      "id": 18,
+      "name": "Yogur Griego",
+      "category": "lácteos",
+      "price": 2.1,
+      "image": "https://images.unsplash.com/photo-1571212515416-fca88c5b4d8f"
+    },
+    {
+      "id": 19,
+      "name": "Mantequilla",
+      "category": "lácteos",
+      "price": 2.8,
+      "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d"
+    },
+    {
+      "id": 20,
+      "name": "Huevos",
+      "category": "lácteos",
+      "price": 2.6,
+      "image": "https://images.unsplash.com/photo-1506976785307-8732e854ad03"
+    },
+    {
+      "id": 21,
+      "name": "Pizza Congelada",
+      "category": "congelados",
+      "price": 4.99,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+    },
+    {
+      "id": 22,
+      "name": "Patatas Fritas Congeladas",
+      "category": "congelados",
+      "price": 3.2,
+      "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f"
+    },
+    {
+      "id": 23,
+      "name": "Helado de Vainilla",
+      "category": "congelados",
+      "price": 5.5,
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb"
+    },
+    {
+      "id": 24,
+      "name": "Verduras Congeladas",
+      "category": "congelados",
+      "price": 2.7,
+      "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999"
+    },
+    {
+      "id": 25,
+      "name": "Palitos de Pescado",
+      "category": "congelados",
+      "price": 4.2,
+      "image": "https://images.unsplash.com/photo-1559737558-2f5a35f4523b"
+    },
+    {
+      "id": 26,
+      "name": "Lavavajillas",
+      "category": "limpieza",
+      "price": 2.99,
+      "image": "https://images.unsplash.com/photo-1583947582886-f40ec95dd752"
+    },
+    {
+      "id": 27,
+      "name": "Detergente para Ropa",
+      "category": "limpieza",
+      "price": 7.5,
+      "image": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce"
+    },
+    {
+      "id": 28,
+      "name": "Limpiador Multiusos",
+      "category": "limpieza",
+      "price": 3.4,
+      "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952"
+    },
+    {
+      "id": 29,
+      "name": "Papel de Cocina",
+      "category": "limpieza",
+      "price": 4.1,
+      "image": "https://images.unsplash.com/photo-1583947215259-38e31be8751f"
+    },
+    {
+      "id": 30,
+      "name": "Bolsas de Basura",
+      "category": "limpieza",
+      "price": 5.25,
+      "image": "https://images.unsplash.com/photo-1604187351574-c75ca79f5807"
+    }
+  ]
+}
